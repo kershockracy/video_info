@@ -1,11 +1,26 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <link rel="stylesheet" href="">
-    <script src="" defer></script>
     <title>Document</title>
 </head>
 <body>
     <h1>Video Info</h1>
+    <form>
+    <div>
+        <label for="">
+            Select a Video
+        </label>
+        <input type="file" accept="video/*">
+    </div>
+    <button type="submit">Get Info!</button>
+    </form>
 </body>
+
+<script>
+    document.querySelector('form').addEventListener('submit',(event) =>{
+        event.preventDefault();
+        const file = document.querySelector('imput').files[0];
+    }
+    );
+</script>
 </html>
